@@ -1,15 +1,15 @@
-# Welcome to your InstantDB NextJS app 👋
+# Infinite Scroll Test
 
-This is a NextJS project scaffolded with create-instant-app.
+Testing the experimental `useInfiniteQuery` hook from `@instantdb/react` ([PR #2334](https://github.com/instantdb/instant/pull/2334)).
 
-To run the development server:
-`npm run dev`
+A simple page that lists ~268 blog post titles from [stopa.io](https://stopa.io), loading 20 at a time with infinite scroll powered by `IntersectionObserver`.
 
-To push schema changes:
-`npx instant-cli push`
+## Setup
 
-To pull schema changes:
-`npx instant-cli pull`
-
-
-Got any feedback or questions? Join our [Discord](https://discord.gg/hgVf9R6SBm)
+```bash
+pnpm install
+cp .env.example .env  # fill in your app ID and admin token
+npx instant-cli push schema --yes
+npx tsx scripts/seed.ts
+pnpm dev
+```

@@ -9,8 +9,8 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@instantdb/react": "latest",
     "@instantdb/admin": "latest",
+    "@instantdb/react": "^0.22.157-branch-drewh-infinite-scroll.23016886160.1",
     "next": "15.4.10",
     "react": "19.1.0",
     "react-dom": "19.1.0"

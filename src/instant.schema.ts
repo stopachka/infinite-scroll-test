@@ -18,6 +18,10 @@ const _schema = i.schema({
       done: i.boolean(),
       createdAt: i.number(),
     }),
+    posts: i.entity({
+      title: i.string(),
+      createdAt: i.number().indexed(),
+    }),
   },
   links: {
     $usersLinkedPrimaryUser: {
